@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables — NUNCA subir a git
+.env
+**/.env
+!**/.env.example
+
+# Logs
+logs/
+*.log
+
+# Docker volumes
+postgres_data/
+redis_data/
+kafka_data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSC
+.vscode/
